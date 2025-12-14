@@ -1,0 +1,8 @@
+s = input()
+result = ''
+
+for i in range (len(s)):
+    if i % 3 == 2:
+        result += s[i]
+
+print(result)
